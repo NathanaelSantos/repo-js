@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de input em HTML</title>
+</head>
+<body>
+    <main>
+        <h1>Tipos de input em HTML</h1>
+        <p>O atributo <code>type</code> define o tipo de campo da tag <code>&lt;input&gt;</code>.</p>
+
+        <table>
+            <caption>Valores de type, suas funções e exemplos de uso</caption>
+            <thead>
+                <tr>
+                    <th scope="col">type</th>
+                    <th scope="col">Para que serve</th>
+                    <th scope="col">Exemplo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row"><code>text</code></th>
+                    <td>Texto em uma linha. É o padrão.</td>
+                    <td>Nome do produto.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>password</code></th>
+                    <td>Oculta visualmente os caracteres.</td>
+                    <td>Senha.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>email</code></th>
+                    <td>Verifica o formato básico de e-mail.</td>
+                    <td>aluno@exemplo.com</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>number</code></th>
+                    <td>Entrada de números.</td>
+                    <td>Quantidade em estoque.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>tel</code></th>
+                    <td>Telefone, sem validar automaticamente o formato.</td>
+                    <td>(79) 99999-9999</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>url</code></th>
+                    <td>Endereço de uma página.</td>
+                    <td>https://exemplo.com</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>search</code></th>
+                    <td>Campo de pesquisa.</td>
+                    <td>Buscar produtos.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>date</code></th>
+                    <td>Data: dia, mês e ano.</td>
+                    <td>Data de cadastro.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>time</code></th>
+                    <td>Horário.</td>
+                    <td>Horário de entrega.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>datetime-local</code></th>
+                    <td>Data e horário, sem fuso horário.</td>
+                    <td>Agendamento.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>month</code></th>
+                    <td>Mês e ano.</td>
+                    <td>Mês de referência.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>week</code></th>
+                    <td>Semana e ano.</td>
+                    <td>Semana de produção.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>color</code></th>
+                    <td>Seletor de cor.</td>
+                    <td>Cor do produto.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>range</code></th>
+                    <td>Controle deslizante numérico.</td>
+                    <td>Volume de 0 a 100.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>checkbox</code></th>
+                    <td>Caixa de seleção independente.</td>
+                    <td>Aceitar os termos.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>radio</code></th>
+                    <td>Escolha de uma opção em um grupo.</td>
+                    <td>Produto ativo ou inativo.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>file</code></th>
+                    <td>Seleção de arquivos.</td>
+                    <td>Foto do produto.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>hidden</code></th>
+                    <td>Campo que não aparece na página.</td>
+                    <td>Identificador do produto.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>submit</code></th>
+                    <td>Botão para enviar o formulário.</td>
+                    <td>Cadastrar.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>reset</code></th>
+                    <td>Botão que restaura os valores iniciais.</td>
+                    <td>Limpar campos.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>button</code></th>
+                    <td>Botão sem ação automática.</td>
+                    <td>Ação definida com JavaScript.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>image</code></th>
+                    <td>Imagem que funciona como botão de envio.</td>
+                    <td>Imagem de “Enviar”.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Exemplos de código</h2>
+        <pre><code>&lt;input type="text"&gt;
+&lt;input type="number"&gt;
+&lt;input type="date"&gt;</code></pre>
+
+        <p><strong>Atenção:</strong> <code>hidden</code> apenas esconde o campo visualmente; ele continua acessível no código da página.</p>
+    </main>
+</body>
+</html>
+

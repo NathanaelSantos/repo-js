@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="C:\Users\natha\Desktop\Competições\Frontend\css\style.css">
+    <title>Cadastro de Produtos</title>
+</head>
+
+<body>
+
+    <h1 class="test test2">Cadastro de produtos</h1>
+
+    <p>Preencha os dados abaixo para cadastrar um produto.</p>
+
+    <section>
+        <h2>Exemplos de HTML</h2>
+
+        <!-- Link: a -->
+        <p>
+            <a href="recupera_senha.html" title="Recuperar Senha" target="_blank" rel="noopener noreferrer">
+                Recuperar Senha
+            </a>
+        </p>
+
+        <!-- Imagem: img -->
+        <img src="C:\Users\natha\Desktop\Competições\Frontend\img\user.png"
+            alt="Imagem de exemplo de um produto"
+        >
+
+        <!-- Lista não ordenada: ul e li -->
+        <h3>Características do produto</h3>
+        <ul>
+            <li>Boa qualidade</li>
+            <li>Fácil de usar</li>
+            <li>Garantia de 1 ano</li>
+        </ul>
+
+        <!-- Lista ordenada: ol e li -->
+        <h3>Passos para cadastrar</h3>
+        <ol>
+            <li>Preencher os dados do produto</li>
+            <li>Informar o preço e a quantidade</li>
+            <li>Clicar em Cadastrar produto</li>
+        </ol>
+    </section>
+
+    <form>
+
+        <div>
+            <h2>Dados do produto</h2>
+
+            <div>
+                <label for="codigo">Código do produto:</label><br>
+                <input type="text" id="codigo" name="codigo">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="nome">Nome do produto:</label><br>
+                <input type="text" id="nome" name="nome">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="categoria">Categoria:</label><br>
+
+                <select id="categoria" name="categoria">
+                    <option value="">Selecione uma categoria</option>
+                    <option value="informatica">Informática</option>
+                    <option value="eletronicos">Eletrônicos</option>
+                    <option value="alimentos">Alimentos</option>
+                    <option value="limpeza">Limpeza</option>
+                    <option value="outros">Outros</option>
+                </select>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="descricao">Descrição:</label><br>
+
+                <textarea
+                    id="descricao"
+                    name="descricao"
+                    rows="5"
+                    cols="60"
+                ></textarea>
+            </div>
+
+        </div>
+
+        <br>
+
+        <div>
+            <h2>Estoque e venda</h2>
+
+            <div>
+                <label for="preco">Preço de venda (R$):</label><br>
+
+                <input
+                    type="number"
+                    id="preco"
+                    name="preco"
+                    placeholder="0,00"
+                    min="0"
+                    step="0.01"
+                >
+            </div>
+
+            <br>
+
+            <div>
+                <label for="quantidade">Quantidade em estoque:</label><br>
+
+                <input
+                    type="number"
+                    id="quantidade"
+                    name="quantidade"
+                    value="0"
+                    min="0"
+                >
+            </div>
+
+            <br>
+
+            <div>
+                <label for="unidade">Unidade de medida:</label><br>
+
+                <select id="unidade" name="unidade">
+                    <option value="unidade">Unidade</option>
+                    <option value="kg">Quilograma</option>
+                    <option value="litro">Litro</option>
+                    <option value="caixa">Caixa</option>
+                    <option value="pacote">Pacote</option>
+                </select>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="data">Data de cadastro:</label><br>
+
+                <input
+                    type="date"
+                    id="data"
+                    name="data"
+                >
+            </div>
+
+            <br>
+
+            <div>
+                <span>Situação do produto:</span><br>
+
+                <input
+                    type="radio"
+                    id="ativo"
+                    name="situacao"
+                    value="ativo"
+                    checked
+                >
+                <label for="ativo">Ativo</label>
+
+                <input
+                    type="radio"
+                    id="inativo"
+                    name="situacao"
+                    value="inativo"
+                >
+                <label for="inativo">Inativo</label>
+            </div>
+
+        </div>
+
+        <br>
+
+        <div>
+            <button type="submit">Cadastrar produto</button>
+
+            <button type="reset">Limpar campos</button>
+        </div>
+
+        <p>Confira os dados antes de cadastrar.</p>
+
+    </form>
+
+</body>
+</html>

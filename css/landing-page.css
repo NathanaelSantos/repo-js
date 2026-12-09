@@ -1,0 +1,194 @@
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7f5;
+    color: #26352f;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Cabeçalho */
+header {
+    align-items: center;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+}
+
+header h2 {
+    color: #1f5c4d;
+    margin: 0;
+}
+
+nav a {
+    color: #26352f;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #1f5c4d;
+}
+
+/* Seção principal */
+.principal {
+    align-items: center;
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 80px 30px;
+}
+
+.texto-principal {
+    max-width: 500px;
+}
+
+.texto-principal h1 {
+    color: #1f5c4d;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.texto-principal p {
+    color: #5d6c65;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.botao {
+    background-color: #1f5c4d;
+    border-radius: 5px;
+    color: #ffffff;
+    display: inline-block;
+    padding: 14px 22px;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #164238;
+}
+
+/* Imagem da seção principal */
+.imagem-principal {
+    width: 45%;
+}
+
+.imagem-principal img {
+    border-radius: 10px;
+    display: block;
+    height: 350px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Seção de benefícios */
+.beneficios {
+    background-color: #ffffff;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.beneficios h2,
+.contato h2 {
+    color: #1f5c4d;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.card {
+    background-color: #f4f7f5;
+    border: 1px solid #dce8e1;
+    border-radius: 8px;
+    padding: 25px;
+    width: 33.33%;
+}
+
+.card h3 {
+    color: #1f5c4d;
+}
+
+.card p {
+    color: #5d6c65;
+    line-height: 1.5;
+}
+
+/* Chamada para ação */
+.contato {
+    background-color: #dcebe4;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contato p {
+    color: #5d6c65;
+    margin-bottom: 25px;
+}
+
+.botao-claro {
+    background-color: #1f5c4d;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1f5c4d;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Em telas pequenas, os elementos ficam um abaixo do outro */
+@media (max-width: 700px) {
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+
+    .principal {
+        flex-direction: column;
+        padding: 50px 25px;
+    }
+
+    .texto-principal {
+        text-align: center;
+    }
+
+    .texto-principal h1 {
+        font-size: 36px;
+    }
+
+    .imagem-principal {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}

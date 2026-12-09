@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: red;
+    color: #fda543;
+}
+
+header {
+    background-color: red;
+    color: #fda543;
+}
+
+.center-title {
+    text-align: center;
+}
+
+
+fieldset {
+   background-color: rgb(255, 248, 248);
+   border: 1px solid #ccc;
+   border-radius: 10px;
+   color: #fda543;
+}
+
+input[type="text"], 
+input[type="number"] {
+    padding: 10px;
+    border-radius: 20px;
+    border-color: white;
+}
+
+select {
+    padding: 10px;
+    border-radius: 20px;
+    border-color: white;
+    background-color: red;
+}

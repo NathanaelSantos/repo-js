@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Minha primeira página</title>
+        <link rel="stylesheet" href="../css/index.css">
+    </head>
+    <body>
+        <header>
+            <div class="center-title">
+                <h1>Bem-vindo!</h1>
+                <p>Esta é minha primeira página web.</p>
+            </div>
+        </header>
+
+        <main>
+            <div class="center-title">
+                <h2>Dados de cadastro</h2>
+                <img src="../img/user.png" alt="Logo da empresa" width="130">
+            </div>
+
+            <fieldset>
+
+
+                <div>
+                    <p>
+                        <label for="nome">valor:</label><br>
+                        <input type="number" min="0" step ="0.1" id="number" required><br>
+                    </p>
+    
+                    <p>
+                        <label for="sobrenome">Sobrenome:</label><br>
+                        <input type="text" maxlength="5" id="sobrenome" required><br>
+                    </p>
+    
+                    <p>
+                        <label for="data">Data de nascimento:</label><br>
+                        <input type="date" id="data" required><br>
+                    </p>
+
+                    <select id="categoria" name="categoria">
+                        <option value="">Selecione uma categoria</option>
+                        <option value="informatica">Informática</option>
+                        <option value="eletronicos">Eletrônicos</option>
+                        <option value="alimentos">Alimentos</option>
+                        <option value="limpeza">Limpeza</option>
+                        <option value="outros">Outros</option>
+                    </select><br>
+    
+                    <p>
+                        <button onclick="window.location.href='login.html'">Enviar</button>
+                        <button type="submit">Salvar</button>
+                    </p>
+                </div>
+            </fieldset>
+        </main> 
+
+        <footer>
+            <p>© 2026 Minha Marca</p>
+        </footer>
+    </body>
+</html>

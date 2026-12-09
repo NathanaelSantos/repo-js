@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"> <!-- “DescriÃ§Ã£o”.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/login.css">
+    <title>Login - Portal do Aluno</title>
+</head>
+<body>
+    <main>
+        <h1>Portal do Aluno</h1>
+        <p>Informe seu e-mail e sua senha para entrar.</p>
+
+        <!-- Formulário de demonstração, sem envio de credenciais. -->
+        <form action="" method="get">
+            <fieldset>
+                <legend>Dados de acesso</legend>
+
+                <div>
+                    <label for="email">E-mail:</label><br>
+                    <input type="email" id="email" 
+                        placeholder="aluno@exemplo.com" 
+                        autocomplete="username" required>
+                </div>
+
+                <p>
+                    <label for="senha">Senha:</label><br>
+                    <input type="password" id="senha"
+                           autocomplete="current-password"
+                           minlength="6" required>
+                </p>
+
+                <p>
+                    <a href="index.html">Recuperar senha</a>
+                </p>
+                <div><button type="submit">Entrar</button></div>
+            </fieldset>
+        </form>     
+    </main>
+</body>
+</html>
